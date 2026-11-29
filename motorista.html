@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carlos Eduardo | CaronaCampus</title>
+  <meta name="description" content="Perfil do motorista, carona de hoje e avaliações.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        CaronaCampus
+      </a>
+      <nav class="nav-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a></li>
+          <li><a href="caronas.html" aria-current="page"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar</a></li>
+          <li><a href="oferecer.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>Oferecer</a></li>
+          <li><a href="entrar.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+
+    <a class="voltar" href="caronas.html" style="margin-top:1.5rem"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6"/></svg>Voltar para as caronas</a>
+
+    <section class="perfil-topo" aria-labelledby="nome-motorista">
+      <img src="img/carlos.svg" alt="Foto de perfil de Carlos Eduardo" width="120" height="120">
+      <div>
+        <h1 id="nome-motorista">Carlos Eduardo</h1>
+        <p>Servidor técnico da UFPB, faz este trajeto de segunda a sexta.</p>
+        <div class="perfil-resumo">
+          <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Servidor verificado pela UFPB</span>
+          <span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>4,9<span class="sr-only"> de 5</span> (37 avaliações)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="layout-perfil">
+      <div>
+        <section class="painel" aria-labelledby="titulo-sobre">
+          <h2 id="titulo-sobre">Sobre a carona</h2>
+          <dl class="dados">
+            <dt>Carro</dt><dd>Gol prata, placa final 42</dd>
+            <dt>Ida (manhã)</dt><dd>Bancários até a UFPB Campus I, 7h10</dd>
+            <dt>Volta (noite)</dt><dd>UFPB Campus I até Mangabeira, passando por Bancários, 22h15</dd>
+            <dt>Ajuda no combustível</dt><dd>R$ 6,00 por pessoa</dd>
+            <dt>Preferências</dt><dd>Sem fumar, música baixa</dd>
+          </dl>
+        </section>
+
+        <section class="painel" aria-labelledby="titulo-avaliacoes">
+          <h2 id="titulo-avaliacoes">O que dizem os passageiros</h2>
+          <ul class="avaliacoes">
+            <li>
+              <span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>5,0<span class="sr-only"> de 5</span></span>
+              <blockquote><p>Pontual, esperou eu sair da prova. Me deixou na porta de casa em Mangabeira.</p></blockquote>
+              <footer>Ana Beatriz, estudante da UFPB</footer>
+            </li>
+            <li>
+              <span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>5,0<span class="sr-only"> de 5</span></span>
+              <blockquote><p>Combinou tudo pelo app, sem precisar ficar mandando mensagem.</p></blockquote>
+              <footer>Lucas, estudante da UFPB</footer>
+            </li>
+            <li>
+              <span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>4,0<span class="sr-only"> de 5</span></span>
+              <blockquote><p>Muito educado. Só saiu uns dez minutos depois do horário.</p></blockquote>
+              <footer>Marina, estudante da UFPB</footer>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="lateral" aria-label="Carona de hoje e pedido">
+        <section class="painel carona-hoje" aria-labelledby="titulo-hoje">
+          <h2 id="titulo-hoje">Carona de hoje</h2>
+          <p class="hora-grande"><time datetime="22:15">22h15</time></p>
+          <dl class="dados">
+            <dt>Saída</dt><dd>UFPB Campus I, estacionamento B</dd>
+            <dt>Destino</dt><dd>Mangabeira</dd>
+            <dt>Vagas</dt><dd><span class="vagas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>2 vagas</span></dd>
+          </dl>
+          <p style="margin-top:1.25rem"><a class="botao botao-farol botao-largo" href="#pedido">Pedir vaga</a></p>
+        </section>
+
+        <section class="painel" id="pedido" aria-labelledby="titulo-pedido">
+          <h2 id="titulo-pedido">Seu pedido</h2>
+          <div class="mensagem-status" role="status">
+            <span class="status status-ok">Confirmado</span>
+            <p>Carlos aceitou seu pedido. Encontro no estacionamento B da UFPB às <time datetime="22:15">22h15</time>.</p>
+          </div>
+          <div class="acoes-seguranca">
+            <a class="botao botao-contorno" href="#pedido"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Compartilhar viagem</a>
+            <a class="botao botao-perigo" href="#pedido"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg>Denunciar</a>
+          </div>
+        </section>
+      </aside>
+    </div>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rodape-sobre">
+          <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
+          <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Cadastro só com e-mail institucional.</p>
+        </section>
+        <nav aria-labelledby="rodape-nav">
+          <h2 id="rodape-nav">Navegação</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="caronas.html">Buscar carona</a></li>
+            <li><a href="oferecer.html">Oferecer carona</a></li>
+            <li><a href="entrar.html">Entrar ou criar conta</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="rodape-ajuda">
+          <h2 id="rodape-ajuda">Ajuda e segurança</h2>
+          <ul>
+            <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
+            <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>

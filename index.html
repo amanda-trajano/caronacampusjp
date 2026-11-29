@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CaronaCampus | Caronas entre casa e faculdade em João Pessoa</title>
+  <meta name="description" content="Encontre ou ofereça carona entre o seu bairro e a sua faculdade em João Pessoa, só entre pessoas das instituições.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        CaronaCampus
+      </a>
+      <nav class="nav-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a></li>
+          <li><a href="caronas.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar</a></li>
+          <li><a href="oferecer.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>Oferecer</a></li>
+          <li><a href="entrar.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="container hero-grade">
+        <div>
+          <h1 id="titulo-hero">Quem faz o seu caminho entre casa e faculdade?</h1>
+          <p class="hero-texto">Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Só entra quem tem e-mail institucional, e todo mundo tem perfil com foto e avaliações.</p>
+        </div>
+
+        <form class="placa-rota" action="caronas.html" method="get" aria-labelledby="titulo-busca">
+          <h2 id="titulo-busca">Buscar carona</h2>
+          <fieldset class="grupo-sentido">
+            <legend class="rotulo">Para onde você vai?</legend>
+            <div class="chips chips-sentido">
+                <label><input type="radio" name="sentido" value="volta" checked><span><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Voltar para casa</span></label>
+                <label><input type="radio" name="sentido" value="ida"><span><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-5h6v5"/></svg>Ir para a faculdade</span></label>
+              </div>
+          </fieldset>
+          <div class="trajeto">
+            <div class="campo campo-rota origem">
+              <label for="instituicao">Faculdade</label>
+              <select id="instituicao" name="instituicao">
+                  <optgroup label="Públicas">
+                    <option value="ufpb-1" selected>UFPB Campus I (Castelo Branco)</option>
+                    <option value="ufpb-ci">UFPB Centro de Informática (Mangabeira)</option>
+                    <option value="ifpb-jp">IFPB Campus João Pessoa (Jaguaribe)</option>
+                    <option value="uepb-jp">UEPB João Pessoa (Cristo Redentor)</option>
+                  </optgroup>
+                  <optgroup label="Particulares">
+                    <option value="unipe">UNIPÊ (Água Fria)</option>
+                    <option value="uninassau">Uninassau (Bairro dos Estados)</option>
+                    <option value="fpb">FPB (Tambiá)</option>
+                    <option value="unifacene">Unifacene (Gramame)</option>
+                    <option value="uniesp">UNIESP (Cabedelo (Morada Nova))</option>
+                  </optgroup>
+              </select>
+            </div>
+            <div class="campo campo-rota destino">
+              <label for="bairro">Seu bairro</label>
+              <select id="bairro" name="bairro">
+                  <option>Altiplano</option>
+                  <option>Bairro dos Estados</option>
+                  <option>Bancários</option>
+                  <option>Bessa</option>
+                  <option>Cabo Branco</option>
+                  <option>Castelo Branco</option>
+                  <option>Centro</option>
+                  <option>Cristo Redentor</option>
+                  <option>Cruz das Armas</option>
+                  <option>Geisel</option>
+                  <option>Jaguaribe</option>
+                  <option>José Américo</option>
+                  <option>Manaíra</option>
+                  <option selected>Mangabeira</option>
+                  <option>Tambaú</option>
+                  <option>Torre</option>
+                  <option>Valentina</option>
+              </select>
+            </div>
+          </div>
+          <div class="linha-campos">
+            <div class="campo">
+              <label for="horario">Horário</label>
+              <input type="time" id="horario" name="horario" value="22:00">
+            </div>
+            <label class="opcao">
+              <input type="checkbox" name="so-mulheres">
+              Só motoristas mulheres
+            </label>
+          </div>
+          <button class="botao botao-farol botao-largo" type="submit"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar carona</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-saidas">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-saidas">Voltando para casa hoje à noite</h2>
+          <a href="caronas.html">Ver todas as caronas</a>
+        </div>
+        <ul class="lista-saidas">
+            <li>
+              <article class="saida" aria-labelledby="carona-rafaela-n">
+                <p class="saida-hora"><time datetime="21:40">21h40</time></p>
+                <div class="saida-principal">
+                  <h3 id="carona-rafaela-n">Para Valentina</h3>
+                  <p>Sai da UFPB Campus I, portão principal</p>
+                  <p class="motorista">
+                    <img src="img/rafaela.svg" alt="Foto de perfil de Rafaela Lima" width="28" height="28">
+                    Rafaela Lima, estudante da UFPB <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span>
+                  </p>
+                </div>
+                <ul class="saida-info">
+                  <li><span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>4,8<span class="sr-only"> de 5</span></span></li>
+                  <li><span class="vagas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>3 vagas</span></li>
+                </ul>
+                <div class="saida-acao">
+                  <a class="botao botao-contorno" href="motorista.html">Ver carona<span class="sr-only"> de Rafaela às 21h40</span></a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="saida" aria-labelledby="carona-carlos-n">
+                <p class="saida-hora"><time datetime="22:15">22h15</time></p>
+                <div class="saida-principal">
+                  <h3 id="carona-carlos-n">Para Mangabeira</h3>
+                  <p>Sai da UFPB Campus I, estacionamento B, passa por Bancários</p>
+                  <p class="motorista">
+                    <img src="img/carlos.svg" alt="Foto de perfil de Carlos Eduardo" width="28" height="28">
+                    Carlos Eduardo, servidor técnico da UFPB <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span>
+                  </p>
+                </div>
+                <ul class="saida-info">
+                  <li><span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>4,9<span class="sr-only"> de 5</span></span></li>
+                  <li><span class="vagas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>2 vagas</span></li>
+                </ul>
+                <div class="saida-acao">
+                  <a class="botao botao-contorno" href="motorista.html">Ver carona<span class="sr-only"> de Carlos às 22h15</span></a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="saida" aria-labelledby="carona-diego-n">
+                <p class="saida-hora"><time datetime="22:30">22h30</time></p>
+                <div class="saida-principal">
+                  <h3 id="carona-diego-n">Para Cristo Redentor</h3>
+                  <p>Sai do IFPB Campus João Pessoa, portão da Av. Primeiro de Maio</p>
+                  <p class="motorista">
+                    <img src="img/diego.svg" alt="Foto de perfil de Diego Araújo" width="28" height="28">
+                    Diego Araújo, estudante do IFPB <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span>
+                  </p>
+                </div>
+                <ul class="saida-info">
+                  <li><span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>4,6<span class="sr-only"> de 5</span></span></li>
+                  <li><span class="vagas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>1 vaga</span></li>
+                </ul>
+                <div class="saida-acao">
+                  <a class="botao botao-contorno" href="motorista.html">Ver carona<span class="sr-only"> de Diego às 22h30</span></a>
+                </div>
+              </article>
+            </li>
+        </ul>
+
+        <div class="cabecalho-secao subsecao">
+          <h2 id="titulo-manha">Indo para a faculdade amanhã cedo</h2>
+          <a href="caronas.html">Ver caronas da manhã</a>
+        </div>
+        <ul class="lista-saidas" aria-labelledby="titulo-manha">
+            <li>
+              <article class="saida" aria-labelledby="carona-patricia-m">
+                <p class="saida-hora"><time datetime="06:50">6h50</time></p>
+                <div class="saida-principal">
+                  <h3 id="carona-patricia-m">Para UNIESP</h3>
+                  <p>Sai de Manaíra, em frente à praça, passa pelo Bessa</p>
+                  <p class="motorista">
+                    <img src="img/patricia.svg" alt="Foto de perfil de Patrícia Nunes" width="28" height="28">
+                    Patrícia Nunes, professora do UNIESP <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span>
+                  </p>
+                </div>
+                <ul class="saida-info">
+                  <li><span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>5,0<span class="sr-only"> de 5</span></span></li>
+                  <li><span class="vagas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>2 vagas</span></li>
+                </ul>
+                <div class="saida-acao">
+                  <a class="botao botao-contorno" href="motorista.html">Ver carona<span class="sr-only"> de Patrícia às 6h50</span></a>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="saida" aria-labelledby="carona-carlos-m">
+                <p class="saida-hora"><time datetime="07:10">7h10</time></p>
+                <div class="saida-principal">
+                  <h3 id="carona-carlos-m">Para UFPB Campus I</h3>
+                  <p>Sai de Bancários, padaria da rua principal</p>
+                  <p class="motorista">
+                    <img src="img/carlos.svg" alt="Foto de perfil de Carlos Eduardo" width="28" height="28">
+                    Carlos Eduardo, servidor técnico da UFPB <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span>
+                  </p>
+                </div>
+                <ul class="saida-info">
+                  <li><span class="nota"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span class="sr-only">Nota </span>4,9<span class="sr-only"> de 5</span></span></li>
+                  <li><span class="vagas"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>3 vagas</span></li>
+                </ul>
+                <div class="saida-acao">
+                  <a class="botao botao-contorno" href="motorista.html">Ver carona<span class="sr-only"> de Carlos às 7h10</span></a>
+                </div>
+              </article>
+            </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao secao-branca" aria-labelledby="titulo-como">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-como">Como funciona</h2>
+          <p>Três passos, da porta de casa à sala de aula.</p>
+        </div>
+        <ol class="passos">
+          <li>
+            <h3>Escolha a faculdade e o bairro</h3>
+            <p>Diga se vai para a faculdade ou se está voltando para casa, e a que horas. Aparecem só as caronas desse caminho.</p>
+          </li>
+          <li>
+            <h3>Confira quem vai dirigir</h3>
+            <p>Veja a foto, a instituição, o selo de verificado e o que outros passageiros disseram.</p>
+          </li>
+          <li>
+            <h3>Peça sua vaga</h3>
+            <p>Você recebe uma notificação quando o motorista aceitar, com o ponto de encontro e o horário.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-inst">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-inst">Faculdades atendidas</h2>
+          <p>Instituições presenciais de João Pessoa e Cabedelo.</p>
+        </div>
+        <ul class="lista-inst">
+          <li>
+            <span class="inst-nome">UFPB – Campus I</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Castelo Branco</span>
+          </li>
+          <li>
+            <span class="inst-nome">UFPB – Centro de Informática</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mangabeira</span>
+          </li>
+          <li>
+            <span class="inst-nome">IFPB – Campus João Pessoa</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Jaguaribe</span>
+          </li>
+          <li>
+            <span class="inst-nome">UEPB – unidade João Pessoa</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Cristo Redentor</span>
+          </li>
+          <li>
+            <span class="inst-nome">UNIPÊ – Centro Universitário de João Pessoa</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Água Fria</span>
+          </li>
+          <li>
+            <span class="inst-nome">Uninassau João Pessoa</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Bairro dos Estados</span>
+          </li>
+          <li>
+            <span class="inst-nome">FPB – Faculdade Internacional da Paraíba</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Tambiá</span>
+          </li>
+          <li>
+            <span class="inst-nome">Unifacene – Nova Esperança</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Gramame</span>
+          </li>
+          <li>
+            <span class="inst-nome">UNIESP – Centro Universitário</span>
+            <span class="inst-bairro"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Cabedelo (Morada Nova)</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao secao-branca" aria-labelledby="titulo-seguranca">
+      <div class="container">
+        <div class="cabecalho-secao">
+          <h2 id="titulo-seguranca">Segurança que já vem pronta</h2>
+          <p>Você não precisa adivinhar se a pessoa é mesmo da faculdade.</p>
+        </div>
+        <ul class="lista-seguranca">
+          <li>
+            <span class="icone-bloco"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <div>
+              <h3>Só e-mail institucional</h3>
+              <p>Cada cadastro é conferido pela instituição antes de oferecer ou pedir carona.</p>
+            </div>
+          </li>
+          <li>
+            <span class="icone-bloco"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg></span>
+            <div>
+              <h3>Avaliações dos dois lados</h3>
+              <p>Ao fim de cada viagem, passageiro e motorista dão nota um para o outro.</p>
+            </div>
+          </li>
+          <li>
+            <span class="icone-bloco"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg></span>
+            <div>
+              <h3>Viagem compartilhada</h3>
+              <p>Envie o trajeto para um contato de confiança e denuncie qualquer problema com um toque.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rodape-sobre">
+          <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
+          <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Cadastro só com e-mail institucional.</p>
+        </section>
+        <nav aria-labelledby="rodape-nav">
+          <h2 id="rodape-nav">Navegação</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="caronas.html">Buscar carona</a></li>
+            <li><a href="oferecer.html">Oferecer carona</a></li>
+            <li><a href="entrar.html">Entrar ou criar conta</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="rodape-ajuda">
+          <h2 id="rodape-ajuda">Ajuda e segurança</h2>
+          <ul>
+            <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
+            <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>

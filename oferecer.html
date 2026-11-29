@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oferecer carona | CaronaCampus</title>
+  <meta name="description" content="Cadastre seu trajeto entre casa e faculdade uma vez só.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        CaronaCampus
+      </a>
+      <nav class="nav-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a></li>
+          <li><a href="caronas.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar</a></li>
+          <li><a href="oferecer.html" aria-current="page"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>Oferecer</a></li>
+          <li><a href="entrar.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container form-pagina">
+
+    <div class="titulo-pagina">
+      <h1>Oferecer carona</h1>
+      <p>Cadastre o trajeto entre a sua casa e a faculdade uma vez e repita nos dias que quiser. Os pedidos chegam como notificação.</p>
+    </div>
+
+    <form class="painel" action="caronas.html" method="get">
+      <fieldset>
+        <legend>Trajeto</legend>
+        <fieldset class="grupo-sentido">
+          <legend class="rotulo">Sentido da carona</legend>
+          <div class="chips chips-sentido">
+                <label><input type="radio" name="sentido" value="volta"><span><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Voltar para casa</span></label>
+                <label><input type="radio" name="sentido" value="ida" checked><span><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-5h6v5"/></svg>Ir para a faculdade</span></label>
+              </div>
+        </fieldset>
+        <div class="linha-campos">
+          <div class="campo">
+            <label for="of-inst">Faculdade</label>
+            <select id="of-inst" name="instituicao">
+                  <optgroup label="Públicas">
+                    <option value="ufpb-1" selected>UFPB Campus I (Castelo Branco)</option>
+                    <option value="ufpb-ci">UFPB Centro de Informática (Mangabeira)</option>
+                    <option value="ifpb-jp">IFPB Campus João Pessoa (Jaguaribe)</option>
+                    <option value="uepb-jp">UEPB João Pessoa (Cristo Redentor)</option>
+                  </optgroup>
+                  <optgroup label="Particulares">
+                    <option value="unipe">UNIPÊ (Água Fria)</option>
+                    <option value="uninassau">Uninassau (Bairro dos Estados)</option>
+                    <option value="fpb">FPB (Tambiá)</option>
+                    <option value="unifacene">Unifacene (Gramame)</option>
+                    <option value="uniesp">UNIESP (Cabedelo (Morada Nova))</option>
+                  </optgroup>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="of-bairro">Bairro</label>
+            <select id="of-bairro" name="bairro">
+                  <option>Altiplano</option>
+                  <option>Bairro dos Estados</option>
+                  <option selected>Bancários</option>
+                  <option>Bessa</option>
+                  <option>Cabo Branco</option>
+                  <option>Castelo Branco</option>
+                  <option>Centro</option>
+                  <option>Cristo Redentor</option>
+                  <option>Cruz das Armas</option>
+                  <option>Geisel</option>
+                  <option>Jaguaribe</option>
+                  <option>José Américo</option>
+                  <option>Manaíra</option>
+                  <option>Mangabeira</option>
+                  <option>Tambaú</option>
+                  <option>Torre</option>
+                  <option>Valentina</option>
+            </select>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="of-encontro">Ponto de encontro</label>
+          <input type="text" id="of-encontro" name="encontro" placeholder="Ex.: padaria da rua principal ou estacionamento B" aria-describedby="dica-encontro">
+          <p class="dica" id="dica-encontro">Escolha um lugar fácil de achar e bem iluminado.</p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Horário e dias</legend>
+        <div class="linha-campos">
+          <div class="campo">
+            <label for="of-horario">Horário de saída</label>
+            <input type="time" id="of-horario" name="horario" value="07:10">
+          </div>
+          <div class="campo">
+            <span class="rotulo" id="rotulo-dias">Dias da semana</span>
+            <div class="chips" role="group" aria-labelledby="rotulo-dias">
+                <label><input type="checkbox" name="dias" value="seg" checked><span aria-hidden="true">Seg</span><span class="sr-only">segunda</span></label>
+                <label><input type="checkbox" name="dias" value="ter" checked><span aria-hidden="true">Ter</span><span class="sr-only">terça</span></label>
+                <label><input type="checkbox" name="dias" value="qua" checked><span aria-hidden="true">Qua</span><span class="sr-only">quarta</span></label>
+                <label><input type="checkbox" name="dias" value="qui" checked><span aria-hidden="true">Qui</span><span class="sr-only">quinta</span></label>
+                <label><input type="checkbox" name="dias" value="sex" checked><span aria-hidden="true">Sex</span><span class="sr-only">sexta</span></label>
+                <label><input type="checkbox" name="dias" value="sab"><span aria-hidden="true">Sáb</span><span class="sr-only">sábado</span></label>
+            </div>
+          </div>
+        </div>
+        <label class="opcao"><input type="checkbox" name="rota-fixa" checked>Salvar como rota fixa e repetir toda semana</label>
+        <label class="opcao"><input type="checkbox" name="volta">Também oferecer a volta (faculdade para casa)</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Vagas e combinados</legend>
+        <div class="linha-campos">
+          <div class="campo">
+            <span class="rotulo" id="rotulo-vagas">Vagas no carro</span>
+            <div class="chips" role="radiogroup" aria-labelledby="rotulo-vagas">
+                <label><input type="radio" name="vagas" value="1"><span>1</span></label>
+                <label><input type="radio" name="vagas" value="2"><span>2</span></label>
+                <label><input type="radio" name="vagas" value="3" checked><span>3</span></label>
+                <label><input type="radio" name="vagas" value="4"><span>4</span></label>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="of-valor">Ajuda no combustível por pessoa (R$)</label>
+            <input type="number" id="of-valor" name="valor" min="0" step="0.5" value="6">
+          </div>
+        </div>
+        <div class="campo">
+          <label for="of-obs">Observações (opcional)</label>
+          <textarea id="of-obs" name="observacoes" placeholder="Ex.: sem fumar, espero até 5 minutos"></textarea>
+        </div>
+        <label class="opcao"><input type="checkbox" name="so-mulheres">Aceitar só passageiras mulheres</label>
+        <label class="opcao"><input type="checkbox" name="mesma-inst">Aceitar só pessoas da minha faculdade</label>
+      </fieldset>
+
+      <button class="botao botao-farol botao-largo" type="submit">Publicar carona</button>
+    </form>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rodape-sobre">
+          <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
+          <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Cadastro só com e-mail institucional.</p>
+        </section>
+        <nav aria-labelledby="rodape-nav">
+          <h2 id="rodape-nav">Navegação</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="caronas.html">Buscar carona</a></li>
+            <li><a href="oferecer.html">Oferecer carona</a></li>
+            <li><a href="entrar.html">Entrar ou criar conta</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="rodape-ajuda">
+          <h2 id="rodape-ajuda">Ajuda e segurança</h2>
+          <ul>
+            <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
+            <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>

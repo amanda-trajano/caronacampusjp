@@ -707,3 +707,267 @@ legend {
 @media (min-width: 1024px) {
   .lista-inst { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* =========================================================
+   18. BARRA DE ACESSIBILIDADE
+   ========================================================= */
+.barra-a11y { background: #0B1533; color: var(--branco); font-size: 0.9375rem; }
+.painel-a11y summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.painel-a11y summary::-webkit-details-marker { display: none; }
+.painel-a11y summary::after { content: "+"; font-size: 1.2em; margin-left: 0.15rem; }
+.painel-a11y[open] summary::after { content: "−"; }
+.opcoes-a11y { display: grid; gap: 0.15rem; padding: 0 0 0.85rem; }
+.opcoes-a11y .opcao input { accent-color: var(--farol); }
+.opcoes-a11y a { color: var(--branco); font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
+@media (min-width: 768px) {
+  .opcoes-a11y { grid-template-columns: repeat(5, auto); justify-content: start; gap: 0 1.75rem; }
+}
+
+/* Alto contraste: troca as variáveis de cor */
+body:has(#a11y-contraste:checked) {
+  --noite: #000000; --noite-2: #1F1F1F;
+  --azul: #0033CC; --azul-escuro: #001A80;
+  --farol: #FFE14D; --farol-claro: #FFE14D;
+  --asfalto: #000000; --cinza: #1A1A1A;
+  --linha: #000000; --calcada: #FFFFFF;
+}
+body:has(#a11y-contraste:checked) .hero-texto,
+body:has(#a11y-contraste:checked) .rodape,
+body:has(#a11y-contraste:checked) .nav-principal a { color: #FFFFFF; }
+body:has(#a11y-contraste:checked) .nav-principal { background: #000; }
+body:has(#a11y-contraste:checked) .painel,
+body:has(#a11y-contraste:checked) .lista-inst li,
+body:has(#a11y-contraste:checked) .status { border: 2px solid #000; }
+body:has(#a11y-contraste:checked) .botao { border-width: 3px; }
+body:has(#a11y-contraste:checked) .botao-farol { border-color: #000; }
+body:has(#a11y-contraste:checked) a:not(.botao) { text-decoration: underline; }
+
+/* Texto maior: como tudo usa rem, aumentar a fonte base aumenta o site inteiro */
+html:has(#a11y-texto:checked) { font-size: 118.75%; }
+
+/* Mais espaço entre linhas e letras (ajuda na leitura com TDAH e dislexia) */
+body:has(#a11y-espaco:checked) { line-height: 1.95; letter-spacing: 0.02em; word-spacing: 0.08em; }
+body:has(#a11y-espaco:checked) p { max-width: 65ch; }
+
+/* Modo foco (TDAH): esconde o que não é essencial e reforça o foco */
+.aviso-foco { display: none; }
+body:has(#a11y-foco:checked) .aviso-foco {
+  display: block;
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-left: 6px solid var(--azul);
+  background: #EEF2FE;
+  border-radius: var(--raio-p);
+  font-weight: 700;
+}
+body:has(#a11y-foco:checked) .extra,
+body:has(#a11y-foco:checked) .hero::after { display: none; }
+body:has(#a11y-foco:checked) :focus-visible { outline-width: 5px; outline-offset: 4px; }
+body:has(#a11y-foco:checked) *,
+body:has(#a11y-foco:checked) *::before,
+body:has(#a11y-foco:checked) *::after { animation: none !important; transition: none !important; }
+
+/* =========================================================
+   19. NOVOS BLOCOS: etapas, lembrete, QR code, relógio, tour
+   ========================================================= */
+.passo-de {
+  display: block;
+  font-family: var(--fonte-texto);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--azul);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.etapas {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  counter-reset: etapa;
+}
+.etapas li {
+  counter-increment: etapa;
+  padding-top: 0.6rem;
+  border-top: 4px solid var(--linha);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.etapas li::before { content: counter(etapa) ". "; }
+
+.proximos-passos { margin: 1rem 0 0; padding-left: 1.25rem; }
+.proximos-passos li { margin-bottom: 0.4rem; }
+
+.qr-embarque {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px dashed #9AA6C4;
+  border-radius: var(--raio-g);
+}
+.qr-embarque img { width: 112px; height: 112px; background: #fff; padding: 4px; border-radius: 6px; }
+.qr-embarque p { margin: 0; font-size: 0.9375rem; }
+.codigo-embarque {
+  display: inline-block;
+  margin-top: 0.35rem;
+  font-family: var(--fonte-titulo);
+  font-weight: 800;
+  font-size: 1.375rem;
+  letter-spacing: 0.08em;
+}
+
+.bloco-relogio {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  margin: 0 0 1.75rem;
+  padding: 1.25rem;
+  background: var(--calcada);
+  border-radius: var(--raio-g);
+}
+.relogio {
+  justify-self: center;
+  width: 168px;
+  padding: 1rem;
+  border: 10px solid var(--asfalto);
+  border-radius: 38px;
+  background: var(--noite);
+  color: var(--branco);
+  text-align: center;
+}
+.relogio p { margin: 0 0 0.6rem; font-size: 0.9375rem; line-height: 1.35; }
+.relogio-botoes { display: flex; gap: 0.4rem; justify-content: center; }
+.relogio-botoes span { flex: 1; padding: 0.35rem 0; border-radius: 999px; font-weight: 700; font-size: 0.8125rem; }
+.relogio-botoes .sim { background: var(--farol); color: var(--noite); }
+.relogio-botoes .nao { background: var(--noite-2); color: var(--branco); }
+.bloco-relogio h3 { margin-bottom: 0.3rem; }
+.bloco-relogio p { margin: 0; color: var(--cinza); }
+@media (min-width: 768px) { .bloco-relogio { grid-template-columns: auto 1fr; } }
+
+.tour {
+  margin-top: 1.5rem;
+  border: 2px solid var(--azul);
+  border-radius: var(--raio-g);
+  padding: 0 1rem;
+}
+.tour summary { min-height: 48px; display: flex; align-items: center; font-weight: 700; color: var(--azul); cursor: pointer; }
+.tour ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+.tour li { margin-bottom: 0.5rem; }
+
+.selo-libras {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: #EFEAFE;
+  color: #4B2FB8;
+  font-weight: 700;
+  font-size: 0.8125rem;
+}
+.selo-libras .icone { width: 16px; height: 16px; }
+
+/* páginas de texto: privacidade e acessibilidade */
+.texto-pagina { padding-bottom: var(--espaco-secao); }
+.texto-pagina .painel { margin-bottom: 1.25rem; }
+.texto-pagina .painel h2 { display: flex; align-items: center; gap: 0.5rem; }
+.texto-pagina ul { padding-left: 1.25rem; margin: 0; }
+.texto-pagina li { margin-bottom: 0.45rem; }
+.exemplo-dado {
+  margin: 1rem 0 0;
+  padding: 1rem;
+  background: var(--calcada);
+  border-left: 6px solid var(--farol);
+  border-radius: var(--raio-p);
+  font-weight: 700;
+}
+.interruptor { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 56px; border-bottom: 1px solid var(--linha); }
+.interruptor:last-of-type { border-bottom: 0; }
+.interruptor input {
+  appearance: none;
+  flex-shrink: 0;
+  width: 52px; height: 30px;
+  border-radius: 999px;
+  background: #B9C2D6;
+  position: relative;
+  cursor: pointer;
+}
+.interruptor input::after {
+  content: "";
+  position: absolute;
+  top: 4px; left: 4px;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--branco);
+  transition: left 0.15s;
+}
+.interruptor input:checked { background: var(--ok); }
+.interruptor input:checked::after { left: 26px; }
+.bloco-relogio .relogio { margin: 0; width: 196px; }
+.bloco-relogio .relogio p { color: var(--branco); }
+
+/* =========================================================
+   20. LOGIN COM GOOGLE E CADASTRO
+   ========================================================= */
+.botao-google {
+  background: var(--branco);
+  color: var(--asfalto);
+  border-color: #B9C2D6;
+  margin-top: 1.25rem;
+}
+.botao-google:hover { background: var(--calcada); color: var(--asfalto); }
+.divisor {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  color: var(--cinza);
+  font-size: 0.9375rem;
+}
+.divisor::before, .divisor::after { content: ""; flex: 1; border-top: 1px solid var(--linha); }
+.caixa-entrar form { margin-top: 0; }
+
+input[type="file"] {
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  border: 2px dashed #9AA6C4;
+  border-radius: var(--raio-p);
+  background: var(--calcada);
+  cursor: pointer;
+}
+input[type="file"]::file-selector-button {
+  margin-right: 0.75rem;
+  padding: 0.5rem 1rem;
+  font: 700 0.9375rem var(--fonte-texto);
+  color: var(--branco);
+  background: var(--azul);
+  border: 0;
+  border-radius: var(--raio-p);
+  cursor: pointer;
+}
+
+.como-verifica {
+  margin: 0 0 1.5rem;
+  padding: 1.25rem;
+  border-left: 6px solid var(--azul);
+  background: #EEF2FE;
+  border-radius: var(--raio-p);
+}
+.como-verifica h2 { display: flex; align-items: center; gap: 0.5rem; font-size: 1.1875rem; }
+.como-verifica ol { margin: 0; padding-left: 1.25rem; }
+.como-verifica li { margin-bottom: 0.35rem; }
+@media (min-width: 768px) { .form-pagina .linha-campos { align-items: start; } }

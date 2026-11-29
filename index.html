@@ -14,6 +14,21 @@
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
+  <div class="barra-a11y">
+    <div class="container">
+      <details class="painel-a11y">
+        <summary><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3 6M12 14.5l3 6"/></svg>Acessibilidade</summary>
+        <div class="opcoes-a11y">
+          <label class="opcao"><input type="checkbox" id="a11y-contraste">Alto contraste</label>
+          <label class="opcao"><input type="checkbox" id="a11y-texto">Texto maior</label>
+          <label class="opcao"><input type="checkbox" id="a11y-espaco">Mais espaço entre linhas</label>
+          <label class="opcao"><input type="checkbox" id="a11y-foco">Modo foco (menos distrações)</label>
+          <a href="acessibilidade.html">Conheça todos os recursos</a>
+        </div>
+      </details>
+    </div>
+  </div>
+
   <header class="topo">
     <div class="container">
       <a class="marca" href="index.html">
@@ -37,7 +52,8 @@
       <div class="container hero-grade">
         <div>
           <h1 id="titulo-hero">Quem faz o seu caminho entre casa e faculdade?</h1>
-          <p class="hero-texto">Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Só entra quem tem e-mail institucional, e todo mundo tem perfil com foto e avaliações.</p>
+          <p class="hero-texto">Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Todo cadastro é conferido com a matrícula e a declaração da faculdade, e todo mundo tem perfil com foto e avaliações.</p>
+          <p class="aviso-foco" style="color:var(--asfalto)">Modo foco ativo: mostramos só o essencial. Para desligar, abra Acessibilidade no topo.</p>
         </div>
 
         <form class="placa-rota" action="caronas.html" method="get" aria-labelledby="titulo-busca">
@@ -161,7 +177,7 @@
                   <p>Sai do IFPB Campus João Pessoa, portão da Av. Primeiro de Maio</p>
                   <p class="motorista">
                     <img src="img/diego.svg" alt="Foto de perfil de Diego Araújo" width="28" height="28">
-                    Diego Araújo, estudante do IFPB <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span>
+                    Diego Araújo, estudante do IFPB <span class="selo"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Verificado</span> <span class="selo-libras"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 11V5.5a1.5 1.5 0 0 1 3 0V10M10 9.5V4a1.5 1.5 0 0 1 3 0v6M13 9.5V5a1.5 1.5 0 0 1 3 0v6.5M16 9a1.5 1.5 0 0 1 3 0v4.5c0 4-3 7-7 7-3 0-5-1.5-6.5-4L3.8 13a1.5 1.5 0 0 1 2.4-1.8L7 12.5"/></svg>Comunica-se em Libras</span>
                   </p>
                 </div>
                 <ul class="saida-info">
@@ -247,7 +263,7 @@
       </div>
     </section>
 
-    <section class="secao" aria-labelledby="titulo-inst">
+    <section class="secao extra" aria-labelledby="titulo-inst">
       <div class="container">
         <div class="cabecalho-secao">
           <h2 id="titulo-inst">Faculdades atendidas</h2>
@@ -294,7 +310,7 @@
       </div>
     </section>
 
-    <section class="secao secao-branca" aria-labelledby="titulo-seguranca">
+    <section class="secao secao-branca extra" aria-labelledby="titulo-seguranca">
       <div class="container">
         <div class="cabecalho-secao">
           <h2 id="titulo-seguranca">Segurança que já vem pronta</h2>
@@ -302,10 +318,10 @@
         </div>
         <ul class="lista-seguranca">
           <li>
-            <span class="icone-bloco"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <span class="icone-bloco"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></span>
             <div>
-              <h3>Só e-mail institucional</h3>
-              <p>Cada cadastro é conferido pela instituição antes de oferecer ou pedir carona.</p>
+              <h3>Matrícula verificada</h3>
+              <p>Cada pessoa envia a matrícula e a declaração da faculdade, conferidas antes de oferecer ou pedir carona.</p>
             </div>
           </li>
           <li>
@@ -334,7 +350,7 @@
         <section aria-labelledby="rodape-sobre">
           <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
           <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
-          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Cadastro só com e-mail institucional.</p>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Todo cadastro é conferido com a matrícula e a declaração da faculdade.</p>
         </section>
         <nav aria-labelledby="rodape-nav">
           <h2 id="rodape-nav">Navegação</h2>
@@ -342,7 +358,10 @@
             <li><a href="index.html">Início</a></li>
             <li><a href="caronas.html">Buscar carona</a></li>
             <li><a href="oferecer.html">Oferecer carona</a></li>
-            <li><a href="entrar.html">Entrar ou criar conta</a></li>
+            <li><a href="entrar.html">Entrar</a></li>
+            <li><a href="cadastro.html">Criar conta</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+            <li><a href="privacidade.html">Privacidade e seus dados</a></li>
           </ul>
         </nav>
         <section aria-labelledby="rodape-ajuda">
@@ -350,12 +369,21 @@
           <ul>
             <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
             <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
-            <li><a href="https://github.com/" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+            <li><a href="https://github.com/amanda-trajano/projetofinal-front" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
           </ul>
         </section>
       </div>
       <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
     </div>
   </footer>
+
+  <!-- Tradutor de Libras do governo federal (VLibras) -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="js/acessibilidade.js"></script>
 </body>
 </html>

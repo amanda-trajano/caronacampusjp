@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Entrar | CaronaCampus</title>
-  <meta name="description" content="Entre com o e-mail da sua instituição.">
+  <meta name="description" content="Entre no CaronaCampus com o Google ou com seu e-mail.">
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +13,21 @@
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="barra-a11y">
+    <div class="container">
+      <details class="painel-a11y">
+        <summary><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3 6M12 14.5l3 6"/></svg>Acessibilidade</summary>
+        <div class="opcoes-a11y">
+          <label class="opcao"><input type="checkbox" id="a11y-contraste">Alto contraste</label>
+          <label class="opcao"><input type="checkbox" id="a11y-texto">Texto maior</label>
+          <label class="opcao"><input type="checkbox" id="a11y-espaco">Mais espaço entre linhas</label>
+          <label class="opcao"><input type="checkbox" id="a11y-foco">Modo foco (menos distrações)</label>
+          <a href="acessibilidade.html">Conheça todos os recursos</a>
+        </div>
+      </details>
+    </div>
+  </div>
 
   <header class="topo">
     <div class="container">
@@ -35,31 +50,15 @@
     <section class="painel caixa-entrar" aria-labelledby="titulo-entrar">
       <img class="marca-grande" src="img/logo.svg" alt="" width="56" height="56">
       <h1 id="titulo-entrar" style="font-size:2rem">Entrar</h1>
-      <p class="dica">Use o e-mail da sua faculdade. É assim que sabemos que todo mundo aqui estuda ou trabalha em uma instituição de João Pessoa.</p>
+      <p class="dica">Entre com a conta do Google ou com o e-mail e a senha que você cadastrou.</p>
+
+      <a class="botao botao-google botao-largo" href="caronas.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar com o Google</a>
+      <p class="divisor"><span>ou</span></p>
 
       <form action="caronas.html" method="get">
         <div class="campo">
-          <label for="inst-login">Sua faculdade</label>
-          <select id="inst-login" name="instituicao">
-                  <optgroup label="Públicas">
-                    <option value="ufpb-1" selected>UFPB Campus I (Castelo Branco)</option>
-                    <option value="ufpb-ci">UFPB Centro de Informática (Mangabeira)</option>
-                    <option value="ifpb-jp">IFPB Campus João Pessoa (Jaguaribe)</option>
-                    <option value="uepb-jp">UEPB João Pessoa (Cristo Redentor)</option>
-                  </optgroup>
-                  <optgroup label="Particulares">
-                    <option value="unipe">UNIPÊ (Água Fria)</option>
-                    <option value="uninassau">Uninassau (Bairro dos Estados)</option>
-                    <option value="fpb">FPB (Tambiá)</option>
-                    <option value="unifacene">Unifacene (Gramame)</option>
-                    <option value="uniesp">UNIESP (Cabedelo (Morada Nova))</option>
-                  </optgroup>
-          </select>
-        </div>
-        <div class="campo">
-          <label for="email">E-mail institucional</label>
-          <input type="email" id="email" name="email" autocomplete="email" placeholder="nome@instituicao.edu.br" required aria-describedby="dica-email">
-          <p class="dica" id="dica-email">E-mails pessoais (Gmail, Hotmail) não são aceitos.</p>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="nome@gmail.com" required>
         </div>
         <div class="campo">
           <label for="senha">Senha</label>
@@ -68,7 +67,16 @@
         <button class="botao botao-azul botao-largo" type="submit">Entrar</button>
       </form>
 
-      <p style="margin:1.5rem 0 0">Primeira vez aqui? <a href="entrar.html">Criar conta com e-mail institucional</a></p>
+      <p style="margin:1.5rem 0 0">Não tem conta? <a href="cadastro.html">Criar conta</a></p>
+
+      <details class="tour">
+        <summary>Primeira vez aqui? Veja o tour em 3 passos</summary>
+        <ol>
+          <li><strong>Escolha o sentido:</strong> "Ir para a faculdade" ou "Voltar para casa".</li>
+          <li><strong>Escolha a faculdade, o bairro e o horário</strong> e veja quem faz esse caminho.</li>
+          <li><strong>Confira o perfil e peça a vaga.</strong> Você recebe um aviso quando o motorista aceitar.</li>
+        </ol>
+      </details>
     </section>
   </main>
 
@@ -78,7 +86,7 @@
         <section aria-labelledby="rodape-sobre">
           <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
           <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
-          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Cadastro só com e-mail institucional.</p>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Todo cadastro é conferido com a matrícula e a declaração da faculdade.</p>
         </section>
         <nav aria-labelledby="rodape-nav">
           <h2 id="rodape-nav">Navegação</h2>
@@ -86,7 +94,10 @@
             <li><a href="index.html">Início</a></li>
             <li><a href="caronas.html">Buscar carona</a></li>
             <li><a href="oferecer.html">Oferecer carona</a></li>
-            <li><a href="entrar.html">Entrar ou criar conta</a></li>
+            <li><a href="entrar.html">Entrar</a></li>
+            <li><a href="cadastro.html">Criar conta</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+            <li><a href="privacidade.html">Privacidade e seus dados</a></li>
           </ul>
         </nav>
         <section aria-labelledby="rodape-ajuda">
@@ -94,12 +105,21 @@
           <ul>
             <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
             <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
-            <li><a href="https://github.com/" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+            <li><a href="https://github.com/amanda-trajano/projetofinal-front" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
           </ul>
         </section>
       </div>
       <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
     </div>
   </footer>
+
+  <!-- Tradutor de Libras do governo federal (VLibras) -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="js/acessibilidade.js"></script>
 </body>
 </html>

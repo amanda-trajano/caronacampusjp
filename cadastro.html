@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar conta | CaronaCampus</title>
+  <meta name="description" content="Crie sua conta com o Google ou e-mail e comprove seu vínculo com a faculdade.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="barra-a11y">
+    <div class="container">
+      <details class="painel-a11y">
+        <summary><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3 6M12 14.5l3 6"/></svg>Acessibilidade</summary>
+        <div class="opcoes-a11y">
+          <label class="opcao"><input type="checkbox" id="a11y-contraste">Alto contraste</label>
+          <label class="opcao"><input type="checkbox" id="a11y-texto">Texto maior</label>
+          <label class="opcao"><input type="checkbox" id="a11y-espaco">Mais espaço entre linhas</label>
+          <label class="opcao"><input type="checkbox" id="a11y-foco">Modo foco (menos distrações)</label>
+          <a href="acessibilidade.html">Conheça todos os recursos</a>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        CaronaCampus
+      </a>
+      <nav class="nav-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a></li>
+          <li><a href="caronas.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar</a></li>
+          <li><a href="oferecer.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>Oferecer</a></li>
+          <li><a href="entrar.html" aria-current="page"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container form-pagina">
+
+    <div class="titulo-pagina">
+      <h1>Criar conta</h1>
+      <p>Crie sua conta com o Google ou com qualquer e-mail. Depois, comprove que você estuda ou trabalha em uma faculdade com a matrícula e a declaração.</p>
+      <p class="aviso-foco">Modo foco ativo: mostramos só o essencial desta página. Para desligar, abra Acessibilidade no topo.</p>
+    </div>
+
+    <form class="painel" action="caronas.html" method="post" enctype="multipart/form-data">
+      <ol class="etapas" aria-label="Etapas do cadastro">
+        <li>Sua conta</li>
+        <li>Seu vínculo</li>
+        <li>Comprovante</li>
+      </ol>
+
+      <fieldset>
+        <legend><span class="passo-de">Passo 1 de 3</span>Sua conta</legend>
+        <a class="botao botao-google botao-largo" href="#vinculo"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Continuar com o Google</a>
+        <p class="dica" style="margin-top:0.5rem">Usamos só seu nome, e-mail e foto do Google. Nunca publicamos nada na sua conta.</p>
+        <p class="divisor"><span>ou crie com e-mail</span></p>
+        <div class="linha-campos">
+          <div class="campo">
+            <label for="cad-nome">Nome completo</label>
+            <input type="text" id="cad-nome" name="nome" autocomplete="name">
+          </div>
+          <div class="campo">
+            <label for="cad-email">E-mail</label>
+            <input type="email" id="cad-email" name="email" autocomplete="email" placeholder="nome@gmail.com" aria-describedby="dica-cad-email">
+            <p class="dica" id="dica-cad-email">Pode ser Gmail, Outlook ou o e-mail da faculdade, se você tiver.</p>
+          </div>
+        </div>
+        <div class="campo">
+          <label for="cad-senha">Senha</label>
+          <input type="password" id="cad-senha" name="senha" autocomplete="new-password" minlength="8" aria-describedby="dica-senha">
+          <p class="dica" id="dica-senha">Mínimo de 8 caracteres.</p>
+        </div>
+      </fieldset>
+
+      <fieldset id="vinculo">
+        <legend><span class="passo-de">Passo 2 de 3</span>Seu vínculo com a faculdade</legend>
+        <div class="linha-campos">
+          <div class="campo">
+            <label for="cad-inst">Faculdade</label>
+            <select id="cad-inst" name="instituicao" required>
+                  <optgroup label="Públicas">
+                    <option value="ufpb-1" selected>UFPB Campus I (Castelo Branco)</option>
+                    <option value="ufpb-ci">UFPB Centro de Informática (Mangabeira)</option>
+                    <option value="ifpb-jp">IFPB Campus João Pessoa (Jaguaribe)</option>
+                    <option value="uepb-jp">UEPB João Pessoa (Cristo Redentor)</option>
+                  </optgroup>
+                  <optgroup label="Particulares">
+                    <option value="unipe">UNIPÊ (Água Fria)</option>
+                    <option value="uninassau">Uninassau (Bairro dos Estados)</option>
+                    <option value="fpb">FPB (Tambiá)</option>
+                    <option value="unifacene">Unifacene (Gramame)</option>
+                    <option value="uniesp">UNIESP (Cabedelo (Morada Nova))</option>
+                  </optgroup>
+            </select>
+          </div>
+          <div class="campo">
+            <span class="rotulo" id="rotulo-vinculo">Você é</span>
+            <div class="chips" role="radiogroup" aria-labelledby="rotulo-vinculo">
+              <label><input type="radio" name="vinculo" value="estudante" checked><span>Estudante</span></label>
+              <label><input type="radio" name="vinculo" value="professor"><span>Professor(a)</span></label>
+              <label><input type="radio" name="vinculo" value="servidor"><span>Servidor(a)</span></label>
+            </div>
+          </div>
+        </div>
+        <div class="linha-campos">
+          <div class="campo">
+            <label for="cad-matricula">Número de matrícula</label>
+            <input type="text" id="cad-matricula" name="matricula" inputmode="numeric" required aria-describedby="dica-matricula">
+            <p class="dica" id="dica-matricula">Professores e servidores podem informar a matrícula funcional ou o SIAPE.</p>
+          </div>
+          <div class="campo">
+            <label for="cad-curso">Curso ou setor</label>
+            <input type="text" id="cad-curso" name="curso" placeholder="Ex.: Sistemas para Internet">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="passo-de">Passo 3 de 3</span>Comprovante</legend>
+        <div class="campo">
+          <label for="cad-declaracao">Declaração de matrícula ou de vínculo</label>
+          <input type="file" id="cad-declaracao" name="declaracao" accept=".pdf,.jpg,.jpeg,.png" required aria-describedby="dica-declaracao">
+          <p class="dica" id="dica-declaracao">PDF ou foto, com seu nome, a faculdade e a data deste semestre. Geralmente você baixa no portal do aluno.</p>
+        </div>
+        <label class="opcao" style="margin-top:1rem"><input type="checkbox" name="termos" required>Li e aceito a <a href="privacidade.html">política de privacidade</a></label>
+      </fieldset>
+
+      <div class="como-verifica">
+        <h2><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg>Como funciona a verificação</h2>
+        <ol>
+          <li>A equipe confere se a matrícula e a declaração são da faculdade escolhida.</li>
+          <li>Você recebe um aviso na tela e por e-mail quando a conta for aprovada.</li>
+          <li>Até lá, você já pode ver as caronas, mas ainda não pode pedir nem oferecer.</li>
+          <li>A declaração é apagada depois da análise. Fica guardado só que você foi verificado.</li>
+        </ol>
+      </div>
+
+      <button class="botao botao-farol botao-largo" type="submit">Enviar para verificação</button>
+    </form>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rodape-sobre">
+          <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
+          <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Todo cadastro é conferido com a matrícula e a declaração da faculdade.</p>
+        </section>
+        <nav aria-labelledby="rodape-nav">
+          <h2 id="rodape-nav">Navegação</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="caronas.html">Buscar carona</a></li>
+            <li><a href="oferecer.html">Oferecer carona</a></li>
+            <li><a href="entrar.html">Entrar</a></li>
+            <li><a href="cadastro.html">Criar conta</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+            <li><a href="privacidade.html">Privacidade e seus dados</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="rodape-ajuda">
+          <h2 id="rodape-ajuda">Ajuda e segurança</h2>
+          <ul>
+            <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
+            <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
+            <li><a href="https://github.com/amanda-trajano/projetofinal-front" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
+    </div>
+  </footer>
+
+  <!-- Tradutor de Libras do governo federal (VLibras) -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acessibilidade | CaronaCampus</title>
+  <meta name="description" content="Recursos de acessibilidade do CaronaCampus para pessoas cegas, surdas e com TDAH.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,600..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="barra-a11y">
+    <div class="container">
+      <details class="painel-a11y">
+        <summary><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3 6M12 14.5l3 6"/></svg>Acessibilidade</summary>
+        <div class="opcoes-a11y">
+          <label class="opcao"><input type="checkbox" id="a11y-contraste">Alto contraste</label>
+          <label class="opcao"><input type="checkbox" id="a11y-texto">Texto maior</label>
+          <label class="opcao"><input type="checkbox" id="a11y-espaco">Mais espaço entre linhas</label>
+          <label class="opcao"><input type="checkbox" id="a11y-foco">Modo foco (menos distrações)</label>
+          <a href="acessibilidade.html">Conheça todos os recursos</a>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <header class="topo">
+    <div class="container">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        CaronaCampus
+      </a>
+      <nav class="nav-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Início</a></li>
+          <li><a href="caronas.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar</a></li>
+          <li><a href="oferecer.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16v3h-3v-2H7v2H4z"/><path d="M7.5 13.5h.01M16.5 13.5h.01"/></svg>Oferecer</a></li>
+          <li><a href="entrar.html"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container texto-pagina">
+
+    <div class="titulo-pagina">
+      <h1>Acessibilidade</h1>
+      <p>O CaronaCampus foi feito para que todo mundo consiga buscar e oferecer carona sozinho. Veja os recursos e como usá-los.</p>
+    </div>
+
+    <section class="painel" aria-labelledby="titulo-cegos">
+      <h2 id="titulo-cegos"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Pessoas cegas e com baixa visão</h2>
+      <ul>
+        <li>O site funciona com leitores de tela como NVDA, JAWS, VoiceOver e TalkBack.</li>
+        <li>Cada página tem títulos em ordem, regiões nomeadas (topo, menu, conteúdo, rodapé) e um link "Pular para o conteúdo".</li>
+        <li>Todas as fotos têm descrição, e os ícones decorativos ficam ocultos para o leitor de tela.</li>
+        <li>As notas são lidas por extenso ("Nota 4,9 de 5"), e a confirmação do pedido é anunciada automaticamente.</li>
+        <li>No embarque, quem não consegue apontar a câmera para o QR code pode digitar o código do carro.</li>
+        <li>Na barra Acessibilidade há alto contraste e texto maior.</li>
+      </ul>
+    </section>
+
+    <section class="painel" aria-labelledby="titulo-surdos">
+      <h2 id="titulo-surdos"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 11V5.5a1.5 1.5 0 0 1 3 0V10M10 9.5V4a1.5 1.5 0 0 1 3 0v6M13 9.5V5a1.5 1.5 0 0 1 3 0v6.5M16 9a1.5 1.5 0 0 1 3 0v4.5c0 4-3 7-7 7-3 0-5-1.5-6.5-4L3.8 13a1.5 1.5 0 0 1 2.4-1.8L7 12.5"/></svg>Pessoas surdas</h2>
+      <ul>
+        <li>O site tem o VLibras, tradutor de português para Libras do governo federal. Clique no ícone de mãos na lateral da tela e selecione um texto para ver a tradução feita por um avatar.</li>
+        <li>Nenhuma informação depende de som: todo aviso aparece em texto na tela e pode vibrar no celular ou no relógio.</li>
+        <li>Motoristas e passageiros podem informar que se comunicam em Libras, e há um filtro para encontrar quem se comunica em Libras.</li>
+        <li>Todas as combinações podem ser feitas por mensagem de texto, sem ligação.</li>
+      </ul>
+    </section>
+
+    <section class="painel" aria-labelledby="titulo-tdah">
+      <h2 id="titulo-tdah"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>Pessoas com TDAH</h2>
+      <ul>
+        <li>O modo foco, na barra Acessibilidade, esconde as seções que não são essenciais e deixa o foco do teclado mais visível.</li>
+        <li>Os formulários são divididos em passos curtos ("Passo 1 de 3"), para saber sempre onde você está.</li>
+        <li>Depois de pedir uma vaga, aparece uma lista de próximos passos e um lembrete 15 minutos antes da carona.</li>
+        <li>A opção "Mais espaço entre linhas" deixa os textos mais fáceis de acompanhar.</li>
+        <li>O site não tem animações, sons automáticos nem tempo limite para preencher nada.</li>
+      </ul>
+    </section>
+
+    <section class="painel" aria-labelledby="titulo-teclado">
+      <h2 id="titulo-teclado"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Navegação pelo teclado</h2>
+      <ul>
+        <li><strong>Tab</strong> avança para o próximo link ou campo, e <strong>Shift + Tab</strong> volta.</li>
+        <li><strong>Enter</strong> abre links e botões, e <strong>Espaço</strong> marca opções.</li>
+        <li>O elemento em foco ganha um contorno amarelo bem visível.</li>
+      </ul>
+    </section>
+
+    <section class="painel" aria-labelledby="titulo-ajuda">
+      <h2 id="titulo-ajuda"><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/></svg>Encontrou uma barreira?</h2>
+      <p>Conte para a equipe do projeto pela <a href="https://github.com/amanda-trajano/projetofinal-front/issues" target="_blank" rel="noopener">página de problemas do GitHub<span class="sr-only"> (abre em nova aba)</span></a>. Toda sugestão ajuda a melhorar o site.</p>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grade">
+        <section aria-labelledby="rodape-sobre">
+          <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
+          <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Todo cadastro é conferido com a matrícula e a declaração da faculdade.</p>
+        </section>
+        <nav aria-labelledby="rodape-nav">
+          <h2 id="rodape-nav">Navegação</h2>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="caronas.html">Buscar carona</a></li>
+            <li><a href="oferecer.html">Oferecer carona</a></li>
+            <li><a href="entrar.html">Entrar</a></li>
+            <li><a href="cadastro.html">Criar conta</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+            <li><a href="privacidade.html">Privacidade e seus dados</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="rodape-ajuda">
+          <h2 id="rodape-ajuda">Ajuda e segurança</h2>
+          <ul>
+            <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
+            <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
+            <li><a href="https://github.com/amanda-trajano/projetofinal-front" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
+    </div>
+  </footer>
+
+  <!-- Tradutor de Libras do governo federal (VLibras) -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="js/acessibilidade.js"></script>
+</body>
+</html>

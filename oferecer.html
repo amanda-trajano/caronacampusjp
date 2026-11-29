@@ -14,6 +14,21 @@
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
+  <div class="barra-a11y">
+    <div class="container">
+      <details class="painel-a11y">
+        <summary><svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v4.5l-3 6M12 14.5l3 6"/></svg>Acessibilidade</summary>
+        <div class="opcoes-a11y">
+          <label class="opcao"><input type="checkbox" id="a11y-contraste">Alto contraste</label>
+          <label class="opcao"><input type="checkbox" id="a11y-texto">Texto maior</label>
+          <label class="opcao"><input type="checkbox" id="a11y-espaco">Mais espaço entre linhas</label>
+          <label class="opcao"><input type="checkbox" id="a11y-foco">Modo foco (menos distrações)</label>
+          <a href="acessibilidade.html">Conheça todos os recursos</a>
+        </div>
+      </details>
+    </div>
+  </div>
+
   <header class="topo">
     <div class="container">
       <a class="marca" href="index.html">
@@ -36,11 +51,17 @@
     <div class="titulo-pagina">
       <h1>Oferecer carona</h1>
       <p>Cadastre o trajeto entre a sua casa e a faculdade uma vez e repita nos dias que quiser. Os pedidos chegam como notificação.</p>
+      <p class="aviso-foco">Modo foco ativo: mostramos só o essencial desta página. Para desligar, abra Acessibilidade no topo.</p>
     </div>
 
     <form class="painel" action="caronas.html" method="get">
+      <ol class="etapas" aria-label="Etapas do cadastro">
+        <li>Trajeto</li>
+        <li>Horário e dias</li>
+        <li>Vagas e combinados</li>
+      </ol>
       <fieldset>
-        <legend>Trajeto</legend>
+        <legend><span class="passo-de">Passo 1 de 3</span>Trajeto</legend>
         <fieldset class="grupo-sentido">
           <legend class="rotulo">Sentido da carona</legend>
           <div class="chips chips-sentido">
@@ -98,7 +119,7 @@
       </fieldset>
 
       <fieldset>
-        <legend>Horário e dias</legend>
+        <legend><span class="passo-de">Passo 2 de 3</span>Horário e dias</legend>
         <div class="linha-campos">
           <div class="campo">
             <label for="of-horario">Horário de saída</label>
@@ -121,7 +142,7 @@
       </fieldset>
 
       <fieldset>
-        <legend>Vagas e combinados</legend>
+        <legend><span class="passo-de">Passo 3 de 3</span>Vagas e combinados</legend>
         <div class="linha-campos">
           <div class="campo">
             <span class="rotulo" id="rotulo-vagas">Vagas no carro</span>
@@ -143,6 +164,24 @@
         </div>
         <label class="opcao"><input type="checkbox" name="so-mulheres">Aceitar só passageiras mulheres</label>
         <label class="opcao"><input type="checkbox" name="mesma-inst">Aceitar só pessoas da minha faculdade</label>
+        <label class="opcao"><input type="checkbox" name="libras">Eu me comunico em Libras</label>
+        <label class="opcao"><input type="checkbox" name="so-texto">Prefiro combinar só por mensagem de texto</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Como receber os pedidos</legend>
+        <label class="opcao"><input type="checkbox" name="aviso-celular" checked>Notificação na tela do celular</label>
+        <label class="opcao"><input type="checkbox" name="aviso-relogio" checked>Vibração no relógio inteligente</label>
+        <div class="bloco-relogio extra">
+          <figure class="relogio" aria-hidden="true">
+            <p>Ana pediu uma vaga às 22h15</p>
+            <div class="relogio-botoes"><span class="sim">Aceitar</span><span class="nao">Recusar</span></div>
+          </figure>
+          <div>
+            <h3>Aceite pelo relógio, sem pegar o celular</h3>
+            <p>Enquanto dirige, você sente a vibração no pulso e aceita ou recusa o pedido com um toque. O aviso também aparece em texto, então funciona para quem não ouve o som de notificação.</p>
+          </div>
+        </div>
       </fieldset>
 
       <button class="botao botao-farol botao-largo" type="submit">Publicar carona</button>
@@ -156,7 +195,7 @@
         <section aria-labelledby="rodape-sobre">
           <a class="marca" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">CaronaCampus</a>
           <h2 id="rodape-sobre" class="sr-only">Sobre o projeto</h2>
-          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Cadastro só com e-mail institucional.</p>
+          <p>Caronas entre estudantes e servidores das faculdades de João Pessoa, organizadas por instituição, bairro e horário. Todo cadastro é conferido com a matrícula e a declaração da faculdade.</p>
         </section>
         <nav aria-labelledby="rodape-nav">
           <h2 id="rodape-nav">Navegação</h2>
@@ -164,7 +203,10 @@
             <li><a href="index.html">Início</a></li>
             <li><a href="caronas.html">Buscar carona</a></li>
             <li><a href="oferecer.html">Oferecer carona</a></li>
-            <li><a href="entrar.html">Entrar ou criar conta</a></li>
+            <li><a href="entrar.html">Entrar</a></li>
+            <li><a href="cadastro.html">Criar conta</a></li>
+            <li><a href="acessibilidade.html">Acessibilidade</a></li>
+            <li><a href="privacidade.html">Privacidade e seus dados</a></li>
           </ul>
         </nav>
         <section aria-labelledby="rodape-ajuda">
@@ -172,12 +214,21 @@
           <ul>
             <li><a href="tel:190">Emergência: Polícia Militar (190)</a></li>
             <li><a href="tel:180">Central de Atendimento à Mulher (180)</a></li>
-            <li><a href="https://github.com/" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
+            <li><a href="https://github.com/amanda-trajano/projetofinal-front" target="_blank" rel="noopener">Código do projeto no GitHub<span class="sr-only"> (abre em nova aba)</span></a></li>
           </ul>
         </section>
       </div>
       <p class="rodape-final">Projeto acadêmico das disciplinas de Interação Humano-Computador e Tecnologia Front-end, 2026.</p>
     </div>
   </footer>
+
+  <!-- Tradutor de Libras do governo federal (VLibras) -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="js/acessibilidade.js"></script>
 </body>
 </html>
